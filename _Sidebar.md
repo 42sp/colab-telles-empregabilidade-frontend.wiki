@@ -1,7 +1,7 @@
 # My menu
-* [Technical documentation][techdocs]
+* [Backend][backend]
 * [User manual][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/42sp/colab-telles-empregabilidade-frontend/wiki
+[backend]: https://github.com/42sp/colab-telles-empregabilidade-backend/wiki
+[usermanual]: https://github.com/42sp/colab-telles-empregabilidade-backend/wiki/user-manual
