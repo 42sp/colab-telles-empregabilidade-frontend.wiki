@@ -1,6 +1,3 @@
-
-## **Visão Geral do Projeto**
-
 **Duração**: 3 meses (12 semanas)
 
 **Equipe**: 3 pessoas (Full-stack developers)
