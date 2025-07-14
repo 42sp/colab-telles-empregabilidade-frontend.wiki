@@ -7,6 +7,11 @@
 
 **Stack**: React/Tailwind (Frontend), Node.js/FeathersJS (Backend), Supabase (DB/Auth), BrightData (APIs), Render (Hosting)
 
+## Layout
+> https://motiff.com/file/KYYMYwYg8uCcUZeAfIYgPms?nodeId=0%3A1&type=dev
+* tech@42sp.org.br
+* Bs6o$MSLyn9P8#
+
 ## **Fases do Projeto**
 
 ### **Fase 1: Setup e Infraestrutura (Semanas 1-2)**
