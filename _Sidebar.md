@@ -1,7 +1,7 @@
-#Menu
+# Menu
 ## 
-* [Backend][backend]
-* [User manual][usermanual]
+## * [Backend][backend]
+## * [User manual][usermanual]
 ## 
 [home]: https://github.com/42sp/colab-telles-empregabilidade-frontend/wiki
 [backend]: https://github.com/42sp/colab-telles-empregabilidade-backend/wiki
