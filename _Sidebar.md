@@ -1,5 +1,6 @@
 # Menu
 
+* [Home][home]
 * [Backend][backend]
 * [User manual][usermanual]
 
