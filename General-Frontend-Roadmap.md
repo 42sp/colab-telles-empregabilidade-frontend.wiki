@@ -11,6 +11,21 @@
 * tech@42sp.org.br
 * Bs6o$MSLyn9P8#
 
+## Configuração inicial de máquina
+* Instalação do NVM para administrar versões de nodejs
+* Versão de nodejs > 24
+* Chrome com a extensão React Dev tools
+* VScode para codar com extensões (eslint, prettier, tailwind css) se quiserem usar a extensão do github copilot pra ajudar na ajuda de código, podem usar.
+* Postman para testar as conexões de API
+* Gerar sua chave publica ssh (se não tiver) para registrar no github e clonar repositório.
+
+## Boas práticas
+* Usaremos 3 branch (main, staging e developer)
+  *  Main (branch em produção, não é permitido commitar diretamente a essa branch, somente pull request. É necessária a aprovação de um membro)
+  * Staging (ambiente de teste, não é permitido commitar diretamente a essa branch, somente pull request. É necessária a aprovação de um membro)
+  * Developer (ambiente de desenvolvimento, pode ser feito commits diretamente sem aprovação)
+* Fluxo deverá ser, commits na branch de developer, assim que tiver satisfeito com o código, fazer um pull request das alterações para staging. Os pull requests da staging pra main só acontecerão quando o aplicativo for validado no ambiente de teste)
+
 ## **Fases do Projeto**
 
 ### **Fase 1: Setup e Infraestrutura (Semanas 1-2)**
