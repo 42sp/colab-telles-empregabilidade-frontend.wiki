@@ -25,6 +25,7 @@
   * Staging (ambiente de teste, não é permitido commitar diretamente a essa branch, somente pull request. É necessária a aprovação de um membro)
   * Developer (ambiente de desenvolvimento, pode ser feito commits diretamente sem aprovação)
 * Fluxo deverá ser, commits na branch de developer, assim que tiver satisfeito com o código, fazer um pull request das alterações para staging. Os pull requests da staging pra main só acontecerão quando o aplicativo for validado no ambiente de teste)
+* Tentar deixar as funções comentadas para fácil organização
 
 ## **Fases do Projeto**
 
