@@ -28,9 +28,9 @@
 * Tentar deixar as funções comentadas para fácil organização
 
 ## Links úteis
-> https://ui.shadcn.com/ (componentes)
-> https://tailwindcss.com/ (estilos)
-> https://www.youtube.com/watch?v=er_QPBldsXE (Aula exemplo e práticas)
+* > https://ui.shadcn.com/ (componentes)
+* > https://tailwindcss.com/ (estilos)
+* > https://www.youtube.com/watch?v=er_QPBldsXE (Aula exemplo e práticas)
 
 ## **Fases do Projeto**
 
