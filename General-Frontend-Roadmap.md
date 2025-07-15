@@ -27,6 +27,11 @@
 * Fluxo deverá ser, commits na branch de developer, assim que tiver satisfeito com o código, fazer um pull request das alterações para staging. Os pull requests da staging pra main só acontecerão quando o aplicativo for validado no ambiente de teste)
 * Tentar deixar as funções comentadas para fácil organização
 
+## Links úteis
+> https://ui.shadcn.com/ (componentes)
+> https://tailwindcss.com/ (estilos)
+> https://www.youtube.com/watch?v=er_QPBldsXE (Aula exemplo e práticas)
+
 ## **Fases do Projeto**
 
 ### **Fase 1: Setup e Infraestrutura (Semanas 1-2)**
